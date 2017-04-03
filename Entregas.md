@@ -1,4 +1,6 @@
 # Entrega 1
 
-[Entrevista 1 - 17/03/17](https://drive.google.com/open?id=0B37fwlaFFxmBOUlNck1ITzRCUUk)
-[Entrevista 2 - 28/03/17](https://drive.google.com/open?id=0B37fwlaFFxmBc1BFYnBxaEdSLTg)
+[Entrevista I](https://drive.google.com/open?id=1ewUiQwb71krmSZHdyzYU9bu40C8SxEFMSXamWmsiX7k)
+
+[Entrevista II](https://drive.google.com/open?id=1EU6ufkOGn6tr2VE6PxWBthIUkiCJVhUUQu7rZ9wNgAY)
+
