@@ -12,3 +12,9 @@
 [DER](https://drive.google.com/file/d/0B7BPL1b8USAkVmszeFItT0Vvb0U/view?usp=sharing)
 
 [Historias de Usuario](https://www.pivotaltracker.com/n/projects/1997505)
+
+# Entrega 3
+
+[Riesgos](https://drive.google.com/open?id=1f2UecFJ74Os9pkN8Tk7SCkzf8qP3THnmPz3LydlbaSA)
+
+[PGP](https://drive.google.com/open?id=19uF6XbOxtvq0nQaVpEnuJNIzLv6sJB3KkV0Sra89kMs)
