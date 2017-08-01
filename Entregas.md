@@ -31,6 +31,9 @@
 # DER
 [DER](https://drive.google.com/open?id=0B37fwlaFFxmBM2RrVFlJLVlyVTA)
 
+# PGP
+[PGP](https://docs.google.com/document/d/1UkTT3462_Mw9djXU9ioCzoHwcfd4WTKVjUuYveellrM/edit?usp=sharing)
+
 
 
 
