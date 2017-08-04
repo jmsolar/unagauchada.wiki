@@ -34,7 +34,8 @@
 # PGP
 [PGP](https://docs.google.com/document/d/1UkTT3462_Mw9djXU9ioCzoHwcfd4WTKVjUuYveellrM/edit?usp=sharing)
 
-
+# Riesgos 
+[Riesgos](https://drive.google.com/file/d/0B37fwlaFFxmBcGtVbUl0ekowQjA/view?usp=sharing)
 
 
 
